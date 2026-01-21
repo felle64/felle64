@@ -3,5 +3,5 @@
 - 🌱 I’m currently studying: Blockchain Developer
 - 📫 How to reach me:
 - Discord: felkan.
-- Linkedin: https://www.linkedin.com/in/felix-holmberg-593213251/
+
 
