@@ -45,4 +45,4 @@ Formula 1, sim racing, music, and reading about nuclear power.
 
 ### Get in touch
 
-Discord: `felkan.` · Web: [nfktech.com](https://nfktech.com)
+Discord: `felkan.` · Web: [nfktech.com](https://nfktech.com/en)
